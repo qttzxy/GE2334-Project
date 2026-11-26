@@ -1,0 +1,201 @@
+SID,Major,Year,GPA,Skills_Description
+S001,Finance,2,1.98,"Hey everyone, I communicate ideas clearly in public speaking and use Python (numpy and scipy) for coursework. I work well under project deadlines."
+S002,Psychology,3,3.13,"Hi there, I usually deliver final project pitches and handle Q&A."
+S003,Mathematics,4,3.04,"Hi there, I filter anomalies and clean large spreadsheets and deliver final project pitches and handle Q&A. I also run hypothesis tests and regression models. I can help organize shared docs and schedules."
+S004,Psychology,2,2.74,Speak confidently during group demos. I have experience vibe coding functional prototypes with AI coding tools.
+S005,Psychology,1,2.18,Hello! I usually speak confidently during group demos. Always responsive in group chats.
+S006,Materials Engineering,2,3.59,"I lead oral presentations and pitch proposals and rely on vibe coding for rapid prototyping. I also dig into metrics to uncover key insights. Furthermore, I make clean plots and visual reports. I can help organize shared docs and schedules."
+S007,Information Systems,2,2.88,"I use vibe coding workflows with AI assistants and impute null entries and normalize inconsistent records. I also communicate ideas clearly in public speaking. Furthermore, I do vibe coding with AI tools."
+S008,Data Science,4,3,Design clear scatter plots and heatmaps and impute null entries and normalize inconsistent records. I am reliable with deadlines and meeting notes.
+S009,Finance,3,1.65,Hello! I deliver final project pitches and handle Q&A and handle coding tasks in Python.
+S010,Business Analytics,2,2.71,"Hi there, I create quick demos using vibe coding and perform statistical modeling and correlation checks. I enjoy brainstorming project ideas together. I have experience vibe coding functional prototypes with AI coding tools."
+S011,Information Systems,1,2.84,I lead oral presentations and pitch proposals and make clean plots and visual reports.
+S012,Data Science,2,2.64,"I can turn raw numbers into readable charts in Tableau. Also, I perform statistical modeling and correlation checks. Happy to take on whatever tasks are needed."
+S013,Psychology,4,3.05,"Hey everyone, I usually communicate ideas clearly in public speaking."
+S014,Business Analytics,2,3.13,"Hi! I present findings clearly to the class and analyze datasets to find statistically significant trends. I can help organize shared docs and schedules. I have experience vibe coding small tools with AI coding editors. On top of that, I know how to write Java and Python programs."
+S015,Marketing,2,2.97,"I can create quick demos using vibe coding. Also, I communicate ideas clearly in public speaking. Besides that, I run hypothesis tests and regression models."
+S016,Marketing,2,3.33,I perform statistical modeling and correlation checks and present findings clearly to the class. I regularly code in Python to automate workflows.
+S017,Business Analytics,1,2.48,"Mostly I organize slides and present our team's conclusions. Plus, I have experience writing R scripts for statistical tasks."
+S018,Mathematics,1,3.46,"I can communicate ideas clearly in public speaking. Also, I dig into metrics to uncover key insights. I enjoy brainstorming project ideas together."
+S019,Computer Science,3,2.66,"I write basic C++ from intro classes and rely on vibe coding for rapid prototyping. I also lead oral presentations and pitch proposals. Furthermore, I perform statistical modeling and correlation checks."
+S020,Business Analytics,1,2.91,"I can explain technical results to non-technical audiences. Also, I create interactive dashboards and bar charts."
+S021,Business Analytics,2,2.7,I organize slides and present our team's conclusions and craft visual charts to show trends. I am reliable with deadlines and meeting notes.
+S022,Media and Communication,1,2.86,I do data visualization with matplotlib and seaborn and tidy up raw data before analysis. Happy to take on whatever tasks are needed.
+S023,Information Systems,3,2.89,I deliver final project pitches and handle Q&A and rely on vibe coding for rapid prototyping.
+S024,Marketing,3,3.27,I interpret data patterns using clustering and classification and speak confidently during group demos.
+S025,Media and Communication,3,3.9,Mostly I lead oral presentations and pitch proposals. Looking forward to working with a supportive group.
+S026,Data Science,1,2.65,"Hi! I write Python scripts for backend logic and dabble in C++ and Java. I also impute null entries and normalize inconsistent records. Furthermore, I run hypothesis tests and regression models. On top of that, I design slide decks and narrate presentations. I am reliable with deadlines and meeting notes."
+S027,Information Systems,2,3.02,I speak confidently during group demos and work with Python libraries and functions. I work well under project deadlines.
+S028,Architecture,2,2.21,Build small tools using AI tools. Open to learning whatever the team needs.
+S029,Mathematics,3,4.22,"I can preprocess raw survey data and handle missing values. Also, I create interactive dashboards and bar charts. Besides that, I deliver final project pitches and handle Q&A. In addition, I do vibe coding with AI tools lately."
+S030,Business Analytics,3,3.03,"I build visual summaries using seaborn and PowerBI and organize slides and present our team's conclusions. I also tidy up raw data before analysis. Furthermore, I rely on vibe coding for rapid prototyping. Open to learning whatever the team needs."
+S031,Psychology,1,3.15,Mostly I speak confidently during group demos. I am reliable with deadlines and meeting notes.
+S032,Media and Communication,3,3.6,I can explain technical results to non-technical audiences.
+S033,Materials Engineering,4,3.69,"I do exploratory data analysis and summary statistics and explain technical results to non-technical audiences. I also impute null entries and normalize inconsistent records. Furthermore, I create interactive dashboards and bar charts. On top of that, I use R for stats assignments. I'm happy to help with team coordination. I frequently do vibe coding with AI tools to build prototypes."
+S034,Electronic Engineering,3,3.64,"I can communicate ideas clearly in public speaking. Also, I preprocess raw survey data and handle missing values. Besides that, I turn raw numbers into readable charts in Tableau. I often use vibe coding with AI tools to automate tasks."
+S035,Media and Communication,1,3.17,Speak confidently during group demos and rely on vibe coding for rapid prototyping. I am reliable with deadlines and meeting notes.
+S036,Electronic Engineering,3,3.28,Dig into metrics to uncover key insights and create interactive dashboards and bar charts.
+S037,Electronic Engineering,1,2.9,"Hey everyone, I usually organize slides and present our team's conclusions."
+S038,Media and Communication,3,3.9,Conduct quantitative evaluations and A/B test comparisons and deliver final project pitches and handle Q&A.
+S039,Data Science,4,4.02,"I can present findings clearly to the class. Also, I run hypothesis tests and regression models. Besides that, I code in Python to automate tasks."
+S040,Psychology,1,2.95,"I can run hypothesis tests and regression models. Also, I explain technical results to non-technical audiences. I often use vibe coding with AI tools to automate tasks."
+S041,Data Science,1,2.55,"I can build prototypes via vibe coding. Also, I do exploratory data analysis and summary statistics. I'm happy to help with team coordination."
+S042,Media and Communication,2,3.02,I use vibe coding workflows with AI assistants and lead oral presentations and pitch proposals.
+S043,Computer Science,4,3.9,"I can build visual summaries using seaborn and PowerBI. Also, I handle coding tasks in Python. Besides that, I analyze datasets to find statistically significant trends."
+S044,Computer Science,1,3.35,Fix formatting errors and standardize noisy tables and build visual summaries using seaborn and PowerBI. Lately I use vibe coding with AI assistants to put together app demos.
+S045,Computer Science,1,3.71,"Hey everyone, I handle statistical analysis of survey results and deliver final project pitches and handle Q&A. I also program in Python for data workflows. Furthermore, I do data wrangling and preprocessing."
+S046,Marketing,3,3.59,I build visual summaries using seaborn and PowerBI and lead oral presentations and pitch proposals. I often do vibe coding with AI tools to build quick prototypes.
+S047,Finance,4,3.22,Hi! I usually present findings clearly to the class. I enjoy brainstorming project ideas together.
+S048,Finance,3,2.38,Mostly I design slide decks and narrate presentations. Eager to collaborate on this project. I regularly rely on vibe coding workflows to generate layouts and logic.
+S049,Architecture,1,3.77,"Hey everyone, I do data visualization with matplotlib and seaborn and use vibe coding workflows with AI assistants."
+S050,Electronic Engineering,2,2.8,I do Python scripting and algorithm implementation and try vibe coding prototypes. I also filter anomalies and clean large spreadsheets. Looking forward to working with a supportive group.
+S051,Data Science,2,2.62,"I do vibe coding with AI tools and analyze datasets to find statistically significant trends. I also do data visualization with matplotlib and seaborn. Furthermore, I write basic C++ from intro classes. I am reliable with deadlines and meeting notes. I often do vibe coding with AI tools to build quick prototypes."
+S052,Materials Engineering,2,2.51,"I try vibe coding prototypes and tidy up raw data before analysis. I also build prototypes via vibe coding. Furthermore, I do exploratory data analysis and summary statistics. I enjoy brainstorming project ideas together."
+S053,Information Systems,4,2.49,"Hi! I interpret data patterns using clustering and classification and present findings clearly to the class. I also make clean plots and visual reports. Furthermore, I create quick demos using vibe coding."
+S054,Psychology,4,2.96,Hello! I lead oral presentations and pitch proposals and interpret data patterns using clustering and classification. I also do vibe coding with AI tools.
+S055,Electronic Engineering,4,3.13,"I can explain technical results to non-technical audiences. Also, I do data visualization with matplotlib and seaborn. Besides that, I preprocess raw survey data and handle missing values. Always responsive in group chats. Lately I use vibe coding with AI assistants to put together web demos. I also write Python scripts for data processing."
+S056,Business Analytics,3,2.56,"I can deliver final project pitches and handle Q&A. Also, I craft visual charts to show trends. Besides that, I wrangle unstructured datasets and remove duplicates. Besides that, I can program in Python for coursework assignments."
+S057,Computer Science,2,2.63,I present findings clearly to the class and interpret data patterns using clustering and classification. I also tidy up raw data before analysis.
+S058,Electronic Engineering,3,2.84,"I can build visual summaries using seaborn and PowerBI. Also, I organize slides and present our team's conclusions. Besides that, I rely on vibe coding for rapid prototyping. In addition, I impute null entries and normalize inconsistent records. I enjoy brainstorming project ideas together. I also write Python scripts for data processing."
+S059,Media and Communication,1,2.79,Lead oral presentations and pitch proposals. Looking forward to working with a supportive group.
+S060,Electronic Engineering,3,2.73,I interpret data patterns using clustering and classification and write Python scripts for backend logic. I also design slide decks and narrate presentations.
+S061,Data Science,2,2.54,Do data visualization with matplotlib and seaborn. I work well under project deadlines. I enjoy vibe coding functional prototypes using natural language prompts. I am comfortable coding in C++ and Python.
+S062,Information Systems,2,2.74,"Work with AI tools pointers and syntax, speak confidently during group demos and tidy up raw data before analysis."
+S063,Electronic Engineering,2,2.1,Hi! I perform statistical modeling and correlation checks and use vibe coding workflows with AI assistants. I also speak confidently during group demos.
+S064,Computer Science,1,3.02,"Do AI tools scripting and algorithm implementation. I am reliable with deadlines and meeting notes. Besides that, I can program in Python for coursework assignments."
+S065,Electronic Engineering,2,2.85,"Hi there, I communicate ideas clearly in public speaking and handle statistical analysis of survey results. I also use vibe coding workflows with AI assistants. I enjoy brainstorming project ideas together."
+S066,Media and Communication,1,3.14,I craft visual charts to show trends and design slide decks and narrate presentations. I enjoy vibe coding functional prototypes using natural language prompts.
+S067,Electronic Engineering,4,3.16,Mostly I fix formatting errors and standardize noisy tables. I enjoy brainstorming project ideas together.
+S068,Information Systems,1,2.43,Handle coding tasks in AI tools.
+S069,Mathematics,3,4.09,"Hey everyone, I preprocess raw survey data and handle missing values and speak confidently during group demos. I also do vibe coding with AI tools lately. Furthermore, I turn raw numbers into readable charts in Tableau. Happy to take on whatever tasks are needed."
+S070,Electronic Engineering,2,3.56,"Dig into metrics to uncover key insights, rely on vibe coding for rapid prototyping and organize slides and present our team's conclusions."
+S071,Data Science,4,4.16,"I can work with Python libraries and functions. Also, I dig into metrics to uncover key insights. Besides that, I deliver final project pitches and handle Q&A. Open to learning whatever the team needs."
+S072,Data Science,2,3.52,Hi! I fix formatting errors and standardize noisy tables and build prototypes via vibe coding. I also analyze datasets to find statistically significant trends.
+S073,Materials Engineering,1,3.34,"I can turn raw numbers into readable charts in Tableau. Also, I create quick demos using vibe coding. I can help organize shared docs and schedules."
+S074,Computer Science,1,2.91,I'm happy to help with team coordination and keep track of project milestones. Always responsive in group chats.
+S075,Architecture,1,2.78,I do exploratory data analysis and summary statistics and rely on vibe coding for rapid prototyping.
+S076,Marketing,3,3.18,"I can rely on vibe coding for rapid prototyping. Also, I interpret data patterns using clustering and classification."
+S077,Psychology,1,2.91,"I can build visual summaries using seaborn and PowerBI. Also, I lead oral presentations and pitch proposals. I am reliable with deadlines and meeting notes. I have experience vibe coding functional prototypes with AI coding tools. Besides that, I can program in Python for coursework assignments."
+S078,Finance,4,3.43,"I can present findings clearly to the class. Also, I rely on vibe coding for rapid prototyping. Looking forward to working with a supportive group."
+S079,Mathematics,4,2.84,"I can speak confidently during group demos. Also, I make clean plots and visual reports. Besides that, I create quick demos using vibe coding. In addition, I handle statistical analysis of survey results. I work well under project deadlines. On top of that, I know how to write Java and Python programs."
+S080,Media and Communication,3,2.48,Hi! I usually design slide decks and narrate presentations. I enjoy brainstorming project ideas together.
+S081,Data Science,3,2.64,"I can design clear scatter plots and heatmaps. Also, I use vibe coding workflows with AI assistants. Besides that, I do data wrangling and preprocessing. On top of that, I know how to write Java and Python programs."
+S082,Architecture,3,2.74,Preprocess raw survey data and handle missing values.
+S083,Data Science,1,3.32,"I rely on vibe coding for rapid prototyping and create quick demos using vibe coding. I also organize slides and present our team's conclusions. Furthermore, I fix formatting errors and standardize noisy tables."
+S084,Computer Science,4,2.63,I do data visualization with matplotlib and seaborn and rely on vibe coding for rapid prototyping. I also analyze datasets to find statistically significant trends.
+S085,Media and Communication,2,3.02,Design slide decks and narrate presentations. Happy to take on whatever tasks are needed.
+S086,Business Analytics,2,3.5,I run hypothesis tests and regression models and communicate ideas clearly in public speaking. I also craft visual charts to show trends. I work well under project deadlines.
+S087,Psychology,2,2.93,Explain technical results to non-technical audiences and perform statistical modeling and correlation checks.
+S088,Business Analytics,3,3.16,I can speak confidently during group demos. Eager to collaborate on this project.
+S089,Electronic Engineering,3,3.9,"Hi! I use vibe coding workflows with AI assistants and craft visual charts to show trends. I also lead oral presentations and pitch proposals. Furthermore, I filter anomalies and clean large spreadsheets. I often do vibe coding with AI tools to build quick prototypes."
+S090,Media and Communication,4,3.38,Design slide decks and narrate presentations and code simple web pages in HTML and CSS.
+S091,Media and Communication,2,3.63,Handle coding tasks in Python. I can help organize shared docs and schedules.
+S092,Psychology,1,3.15,"Hello! I deliver final project pitches and handle Q&A and wrangle unstructured datasets and remove duplicates. I also use vibe coding workflows with AI assistants. Furthermore, I try vibe coding prototypes. Happy to take on whatever tasks are needed."
+S093,Architecture,3,2.96,"I can run hypothesis tests and regression models. Also, I visualize data in Tableau and matplotlib. Besides that, I rely on vibe coding for rapid prototyping."
+S094,Architecture,1,2.37,Mostly I rely on vibe coding for rapid prototyping.
+S095,Information Systems,2,3.46,"Hi there, I build visual summaries using seaborn and PowerBI and organize slides and present our team's conclusions. I also do vibe coding with AI tools. Happy to take on whatever tasks are needed. Plus, I have experience writing R scripts for statistical tasks."
+S096,Electronic Engineering,3,3.04,"Hi! I try vibe coding prototypes and do vibe coding with AI tools. I also explain technical results to non-technical audiences. Furthermore, I do data visualization with matplotlib and seaborn. On top of that, I fix formatting errors and standardize noisy tables. I regularly analyze datasets to find statistically significant trends. I am reliable with deadlines and meeting notes."
+S097,Data Science,4,3.7,"I perform statistical modeling and correlation checks and create interactive dashboards and bar charts. I also fix formatting errors and standardize noisy tables. Furthermore, I program in Python for data workflows. On top of that, I deliver final project pitches and handle Q&A. Plus, I often do vibe coding with AI tools to speed up prototyping."
+S098,Computer Science,2,3.72,Code in AI tools to automate tasks. Always responsive in group chats.
+S099,Information Systems,2,3.56,Analyze datasets to find statistically significant trends and communicate ideas clearly in public speaking.
+S100,Materials Engineering,1,2.94,Mostly I create quick demos using vibe coding.
+S101,Psychology,2,3.27,I can help organize shared docs and schedules. I'm happy to help with team coordination.
+S102,Business Analytics,2,2.64,I design clear scatter plots and heatmaps and do exploratory data analysis and summary statistics. I also speak confidently during group demos. I have experience vibe coding small tools with AI coding editors. I am comfortable coding in C++ and Python.
+S103,Information Systems,3,2.64,"I can try vibe coding prototypes. Also, I rely on vibe coding for rapid prototyping. Besides that, I clean messy CSV files using pandas. Happy to take on whatever tasks are needed."
+S104,Business Analytics,2,1.82,"I can fix formatting errors and standardize noisy tables. Also, I do vibe coding with AI tools lately. Besides that, I do exploratory data analysis and summary statistics. Eager to collaborate on this project."
+S105,Business Analytics,2,2.86,"I can speak confidently during group demos. Also, I analyze datasets to find statistically significant trends. Besides that, I create quick demos using vibe coding. Open to learning whatever the team needs."
+S106,Materials Engineering,3,2.99,Mostly I rely on vibe coding for rapid prototyping. I have experience vibe coding functional prototypes with AI coding tools.
+S107,Business Analytics,4,3.23,Present findings clearly to the class. I work well under project deadlines. I regularly use vibe coding workflows to generate front-end layouts. I am comfortable coding in C++ and Python.
+S108,Information Systems,4,2.66,"I can run hypothesis tests and regression models. Also, I handle coding tasks in Python. Besides that, I explain technical results to non-technical audiences. I have experience vibe coding functional prototypes with AI coding tools."
+S109,Data Science,4,3.85,"I can interpret data patterns using clustering and classification. Also, I program in Python for data workflows. Besides that, I craft visual charts to show trends. In addition, I preprocess raw survey data and handle missing values. Plus, I present findings clearly to the class. I also use vibe coding workflows to build quick app demos."
+S110,Marketing,3,2.46,Hello! I speak confidently during group demos and do vibe coding with AI tools lately. I regularly code in Python to automate workflows.
+S111,Psychology,3,3.56,Craft visual charts to show trends and deliver final project pitches and handle Q&A.
+S112,Electronic Engineering,2,2.78,"Handle coding tasks in AI tools, speak confidently during group demos and do exploratory data analysis and summary statistics. I work well under project deadlines. Besides that, I can program in Python for coursework assignments."
+S113,Architecture,3,3.37,"Hey everyone, I do data visualization with matplotlib and seaborn and do data wrangling and preprocessing. I also interpret data patterns using clustering and classification. I have experience vibe coding functional prototypes with AI coding tools."
+S114,Business Analytics,4,3.48,"Code in Python to automate tasks, visualize data in Tableau and matplotlib and do data wrangling and preprocessing."
+S115,Business Analytics,2,3.44,Hi! I interpret data patterns using clustering and classification and tidy up raw data before analysis. Open to learning whatever the team needs.
+S116,Materials Engineering,3,3.82,I tidy up raw data before analysis and rely on vibe coding for rapid prototyping. I also interpret data patterns using clustering and classification.
+S117,Electronic Engineering,1,3.11,"I can handle statistical analysis of survey results. Also, I impute null entries and normalize inconsistent records. Besides that, I design slide decks and narrate presentations."
+S118,Psychology,2,3.15,"Hi there, I usually speak confidently during group demos. I enjoy brainstorming project ideas together."
+S119,Electronic Engineering,3,3.02,"I build prototypes via vibe coding and analyze datasets to find statistically significant trends. I also preprocess raw survey data and handle missing values. Furthermore, I present findings clearly to the class. I'm happy to help with team coordination. I am comfortable coding in C++ and Python."
+S120,Information Systems,1,3.85,Hello! I handle statistical analysis of survey results and build prototypes via vibe coding. I enjoy brainstorming project ideas together.
+S121,Psychology,3,3.17,Mostly I explain technical results to non-technical audiences. Eager to collaborate on this project.
+S122,Media and Communication,1,3.13,I work well under project deadlines. I'm reliable with deadlines and meeting notes.
+S123,Materials Engineering,1,3.65,"I conduct quantitative evaluations and A/B test comparisons and use vibe coding workflows with AI assistants. I also impute null entries and normalize inconsistent records. Furthermore, I try vibe coding prototypes. On top of that, I turn raw numbers into readable charts in Tableau. I also write Python scripts for data processing."
+S124,Marketing,2,2.86,Hello! I usually communicate ideas clearly in public speaking. Open to learning whatever the team needs.
+S125,Data Science,2,3.52,"I conduct quantitative evaluations and A/B test comparisons and write basic C++ from intro classes. I also clean messy CSV files using pandas. Furthermore, I create quick demos using vibe coding."
+S126,Computer Science,3,3.21,"I can build prototypes via vibe coding. Also, I analyze datasets to find statistically significant trends. Besides that, I organize slides and present our team's conclusions. I work well under project deadlines."
+S127,Computer Science,1,3.9,"I design clear scatter plots and heatmaps and do vibe coding with AI tools. I also tidy up raw data before analysis. Furthermore, I conduct quantitative evaluations and A/B test comparisons."
+S128,Electronic Engineering,1,3.2,I rely on vibe coding for rapid prototyping and do data wrangling and preprocessing. I am comfortable coding in C++ and Python.
+S129,Data Science,4,3.82,"I code in Python to automate tasks and deliver final project pitches and handle Q&A. I also preprocess raw survey data and handle missing values. Furthermore, I analyze datasets to find statistically significant trends. On top of that, I create interactive dashboards and bar charts. Besides that, I frequently try vibe coding with AI assistants."
+S130,Information Systems,1,3.55,"Impute null entries and normalize inconsistent records, conduct quantitative evaluations and A/B test comparisons and explain technical results to non-technical audiences. I regularly rely on vibe coding workflows to generate layouts and logic."
+S131,Computer Science,2,3.15,Build visual summaries using seaborn and PowerBI and build prototypes via vibe coding.
+S132,Media and Communication,3,2.6,Explain technical results to non-technical audiences. I enjoy vibe coding functional prototypes using natural language prompts.
+S133,Electronic Engineering,4,2.27,"I can build prototypes via vibe coding. Also, I preprocess raw survey data and handle missing values."
+S134,Marketing,2,2.8,"Hi there, I build prototypes via vibe coding and dig into metrics to uncover key insights."
+S135,Psychology,4,3.09,Mostly I lead oral presentations and pitch proposals. I regularly rely on vibe coding workflows to generate layouts and logic.
+S136,Mathematics,3,3.51,Hello! I usually rely on vibe coding for rapid prototyping.
+S137,Finance,1,2.6,I explain technical results to non-technical audiences and create quick demos using vibe coding.
+S138,Information Systems,2,2.82,"Communicate ideas clearly in public speaking, use vibe coding workflows with AI assistants and filter anomalies and clean large spreadsheets."
+S139,Business Analytics,2,3.04,"Hey everyone, I make clean plots and visual reports and lead oral presentations and pitch proposals. I work well under project deadlines."
+S140,Business Analytics,1,3.9,"Lead oral presentations and pitch proposals, dig into metrics to uncover key insights and do data wrangling and preprocessing. I'm happy to help with team coordination."
+S141,Electronic Engineering,2,2.9,"I can do data wrangling and preprocessing. Also, I make clean plots and visual reports. Besides that, I do vibe coding with AI tools."
+S142,Psychology,1,3.16,"I can design slide decks and narrate presentations. Also, I create interactive dashboards and bar charts."
+S143,Materials Engineering,2,3.9,"I make clean plots and visual reports and run hypothesis tests and regression models. I also do vibe coding with AI tools. Furthermore, I communicate ideas clearly in public speaking. Besides that, I can program in Python for coursework assignments."
+S144,Marketing,1,2.99,I can help organize shared docs and schedules. Eager to collaborate on this project.
+S145,Finance,2,3.01,Hi! I analyze datasets to find statistically significant trends and tidy up raw data before analysis.
+S146,Materials Engineering,2,3.53,"I filter anomalies and clean large spreadsheets and dig into metrics to uncover key insights. I also use vibe coding workflows with AI assistants. Furthermore, I use R for stats assignments."
+S147,Psychology,4,2.9,"Run hypothesis tests and regression models, present findings clearly to the class and turn raw numbers into readable charts in Tableau."
+S148,Architecture,3,3.71,"Hi there, I do vibe coding with AI tools and clean messy CSV files using pandas. I regularly code in Python to automate workflows."
+S149,Materials Engineering,3,3.52,"Hi there, I rely on vibe coding for rapid prototyping and do exploratory data analysis and summary statistics. Happy to take on whatever tasks are needed."
+S150,Information Systems,1,3.65,"I can design clear scatter plots and heatmaps. Also, I do vibe coding with AI tools. Besides that, I lead oral presentations and pitch proposals."
+S151,Business Analytics,4,3.5,Hi! I usually organize slides and present our team's conclusions.
+S152,Media and Communication,1,2.92,"I can lead oral presentations and pitch proposals. Also, I build visual summaries using seaborn and PowerBI. I can help organize shared docs and schedules. I regularly rely on vibe coding workflows to generate layouts and logic."
+S153,Finance,4,3.09,Hello! I handle statistical analysis of survey results and design slide decks and narrate presentations. I also do data wrangling and preprocessing.
+S154,Information Systems,1,3.55,"I analyze datasets to find statistically significant trends and communicate ideas clearly in public speaking. I also tidy up raw data before analysis. Eager to collaborate on this project. Besides that, I can program in Python for coursework assignments."
+S155,Electronic Engineering,3,3.36,I design slide decks and narrate presentations and do data wrangling and preprocessing. I can help organize shared docs and schedules.
+S156,Materials Engineering,3,2.22,"I can filter anomalies and clean large spreadsheets. Also, I deliver final project pitches and handle Q&A. Besides that, I visualize data in Tableau and matplotlib. I am reliable with deadlines and meeting notes."
+S157,Data Science,2,2.48,"Hi there, I analyze datasets to find statistically significant trends and impute null entries and normalize inconsistent records. I also run scripts in R Studio. Furthermore, I rely on vibe coding for rapid prototyping."
+S158,Information Systems,2,3.09,I lead oral presentations and pitch proposals and filter anomalies and clean large spreadsheets. I also rely on vibe coding for rapid prototyping.
+S159,Finance,4,3.32,Mostly I perform statistical modeling and correlation checks.
+S160,Architecture,2,2.71,I interpret data patterns using clustering and classification and write Python scripts for backend logic. Happy to take on whatever tasks are needed. I often use vibe coding with AI tools to automate tasks.
+S161,Architecture,3,2.93,"Hi there, I code in Python to automate tasks and impute null entries and normalize inconsistent records. I also analyze datasets to find statistically significant trends. Furthermore, I deliver final project pitches and handle Q&A."
+S162,Mathematics,4,4.29,"I can write Python scripts for backend logic. Also, I lead oral presentations and pitch proposals. Besides that, I do exploratory data analysis and summary statistics. I enjoy brainstorming project ideas together."
+S163,Computer Science,3,2.1,Hello! I use vibe coding workflows with AI assistants and do data wrangling and preprocessing.
+S164,Psychology,3,3.49,Mostly I design slide decks and narrate presentations.
+S165,Computer Science,2,3.02,"I can organize slides and present our team's conclusions. Also, I do vibe coding with AI tools. Besides that, I do exploratory data analysis and summary statistics. In addition, I try vibe coding prototypes."
+S166,Media and Communication,1,2.88,"I run hypothesis tests and regression models and design clear scatter plots and heatmaps. I also do data wrangling and preprocessing. Furthermore, I design slide decks and narrate presentations. I'm happy to help with team coordination."
+S167,Marketing,2,3.45,"Work with Python libraries and functions, write basic C++ from intro classes and analyze datasets to find statistically significant trends. I enjoy vibe coding functional prototypes using natural language prompts."
+S168,Computer Science,3,3.27,"I can speak confidently during group demos. Also, I perform statistical modeling and correlation checks. Besides that, I use vibe coding workflows with AI assistants."
+S169,Media and Communication,2,2.1,I can lead oral presentations and pitch proposals. I regularly code in Python to automate workflows.
+S170,Finance,2,3.39,"I can present findings clearly to the class. Also, I perform statistical modeling and correlation checks."
+S171,Mathematics,3,2.91,Hi! I usually handle statistical analysis of survey results. I'm happy to help with team coordination.
+S172,Architecture,4,2.26,"Handle coding tasks in Python, deliver final project pitches and handle Q&A and impute null entries and normalize inconsistent records."
+S173,Electronic Engineering,3,3,"I can analyze datasets to find statistically significant trends. Also, I explain technical results to non-technical audiences."
+S174,Data Science,4,3.17,"Handle coding tasks in Python, filter anomalies and clean large spreadsheets and handle statistical analysis of survey results. I often use vibe coding with AI tools to automate tasks."
+S175,Finance,1,3.25,"Hi there, I use R for stats assignments and lead oral presentations and pitch proposals. I also conduct quantitative evaluations and A/B test comparisons. Furthermore, I build prototypes via vibe coding. Happy to take on whatever tasks are needed."
+S176,Psychology,3,3.54,Hi! I usually communicate ideas clearly in public speaking.
+S177,Information Systems,2,3.26,Hi! I dabble in C++ and Java and design slide decks and narrate presentations. I also handle coding tasks in Python.
+S178,Information Systems,1,3.2,Mostly I design clear scatter plots and heatmaps.
+S179,Information Systems,1,3.31,Deliver final project pitches and handle Q&A.
+S180,Information Systems,4,3.37,"I create quick demos using vibe coding and do vibe coding with AI tools lately. I also explain technical results to non-technical audiences. Furthermore, I do data visualization with matplotlib and seaborn. Always responsive in group chats. Plus, I have experience writing R scripts for statistical tasks."
+S181,Information Systems,2,3.69,I use vibe coding workflows with AI assistants and preprocess raw survey data and handle missing values. I also present findings clearly to the class. Open to learning whatever the team needs. I enjoy vibe coding simple apps using natural language prompts. I also write Python scripts for data processing.
+S182,Architecture,2,3.16,"I can design slide decks and narrate presentations. Also, I tidy up raw data before analysis. Besides that, I rely on vibe coding for rapid prototyping. I am reliable with deadlines and meeting notes."
+S183,Architecture,3,3.41,"Hi! I build prototypes via vibe coding and wrangle unstructured datasets and remove duplicates. I also handle statistical analysis of survey results. Furthermore, I speak confidently during group demos. On top of that, I do vibe coding with AI tools lately."
+S184,Computer Science,2,3.17,"Handle statistical analysis of survey results, design clear scatter plots and heatmaps and rely on vibe coding for rapid prototyping. I am reliable with deadlines and meeting notes."
+S185,Finance,2,3.68,Hello! I usually lead oral presentations and pitch proposals. I often do vibe coding with AI tools to build quick prototypes.
+S186,Marketing,3,3.37,Mostly I communicate ideas clearly in public speaking.
+S187,Marketing,1,3.43,Hello! I usually deliver final project pitches and handle Q&A.
+S188,Electronic Engineering,1,3.41,Analyze datasets to find statistically significant trends and use vibe coding workflows with AI assistants.
+S189,Electronic Engineering,3,2.81,Tidy up raw data before analysis and explain technical results to non-technical audiences.
+S190,Media and Communication,3,2.69,"I can do vibe coding with AI tools. Also, I communicate ideas clearly in public speaking."
+S191,Materials Engineering,2,3.45,"I can analyze datasets to find statistically significant trends. Also, I do Python scripting and algorithm implementation. I work well under project deadlines."
+S192,Media and Communication,3,2.1,Present findings clearly to the class and do vibe coding with AI tools lately. Open to learning whatever the team needs.
+S193,Electronic Engineering,4,3.04,Mostly I run hypothesis tests and regression models.
+S194,Media and Communication,2,3.67,I deliver final project pitches and handle Q&A and analyze datasets to find statistically significant trends.
+S195,Psychology,3,2.42,I do vibe coding with AI tools and explain technical results to non-technical audiences. I frequently rely on vibe coding with AI editors for small scripts.
+S196,Data Science,2,3.11,Organize slides and present our team's conclusions.
+S197,Media and Communication,4,2.82,Explain technical results to non-technical audiences and run hypothesis tests and regression models.
+S198,Architecture,2,3.54,"I code simple web pages in HTML and CSS and program in Python for data workflows. I also organize slides and present our team's conclusions. Furthermore, I clean messy CSV files using pandas. I enjoy brainstorming project ideas together."
+S199,Psychology,2,2.4,"I can explain technical results to non-technical audiences. Also, I dig into metrics to uncover key insights. I am reliable with deadlines and meeting notes."
+S200,Information Systems,3,2.86,Turn raw numbers into readable charts in Tableau and tidy up raw data before analysis.
